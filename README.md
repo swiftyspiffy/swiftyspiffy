@@ -24,6 +24,7 @@
 - <a href="https://www.micron.com/"><img align="center" src="https://raw.githubusercontent.com/swiftyspiffy/swiftyspiffy/main/assets/micron.svg" alt="Micron Technologies logo" width="16" height="16" /></a> **[Micron Technologies][micron]**, 2017
 
 ### notable side projects
+- **[Mapsake][mapsake-github]** ([App Store][mapsake-store]), a free, open-source app that turns photos and flight logs into a private travel map on iPhone, iPad and Mac.
 - **TwitchLib** ([@TwitchLib/TwitchLib][twitchlib-github]), c# library for interacting with Twitch's API's, chat, pubsub, with an acommpanying Unity wrapper.
 - **[TwitchTokenGenerator.com][twitchtokengenerator]**  ([@swiftyspiffy/twitch-token-generator][twitchtokengenerator-github]), developer tool for generating OAuth tokens for interacting programmatically with Twitch.
 - **[TwitchRSS.com][twitchrss]**  ([@swiftyspiffy/TwitchRSS][twitchrss-github]), service for generating RSS feeds for Twitch streamer stream starts/ends, and channel updates.
@@ -40,6 +41,9 @@
 [lambda]: https://aws.amazon.com/lambda/
 [ec2]: https://aws.amazon.com/ec2/
 [micron]: https://www.micron.com/
+
+[mapsake-github]: https://github.com/swiftyspiffy/Mapsake
+[mapsake-store]: https://apps.apple.com/app/id6775122085
 
 [twitchlib-github]: https://github.com/twitchlib/twitchlib
 
