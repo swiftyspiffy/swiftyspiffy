@@ -43,7 +43,7 @@
 [micron]: https://www.micron.com/
 
 [mapsake-github]: https://github.com/swiftyspiffy/Mapsake
-[mapsake-store]: https://apps.apple.com/app/id6775122085
+[mapsake-store]: https://apps.apple.com/app/id6775122085?ct=github&mt=8&pt=119223713
 
 [twitchlib-github]: https://github.com/twitchlib/twitchlib
 
